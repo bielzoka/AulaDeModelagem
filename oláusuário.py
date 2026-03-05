@@ -1,0 +1,1 @@
+print("ola eu sou Gabriel Lucas")
